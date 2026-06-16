@@ -1,0 +1,206 @@
+fileFormatVersion: 2
+guid: 729994c9088541d4ea819726c32fa811
+ModelImporter:
+  serializedVersion: 22200
+  internalIDToNameTable: []
+  externalObjects: {}
+  materials:
+    materialImportMode: 2
+    materialName: 0
+    materialSearch: 1
+    materialLocation: 1
+  animations:
+    legacyGenerateAnimations: 4
+    bakeSimulation: 0
+    resampleCurves: 1
+    optimizeGameObjects: 0
+    removeConstantScaleCurves: 0
+    motionNodeName: 
+    animationImportErrors: 
+    animationImportWarnings: 
+    animationRetargetingWarnings: 
+    animationDoRetargetingWarnings: 0
+    importAnimatedCustomProperties: 0
+    importConstraints: 0
+    animationCompression: 3
+    animationRotationError: 0.5
+    animationPositionError: 0.5
+    animationScaleError: 0.5
+    animationWrapMode: 0
+    extraExposedTransformPaths: []
+    extraUserProperties: []
+    clipAnimations:
+    - serializedVersion: 16
+      name: Take 001
+      takeName: Take 001
+      internalID: 1827226128182048838
+      firstFrame: 1
+      lastFrame: 300
+      wrapMode: 0
+      orientationOffsetY: 0
+      level: 0
+      cycleOffset: 0
+      loop: 0
+      hasAdditiveReferencePose: 0
+      loopTime: 1
+      loopBlend: 0
+      loopBlendOrientation: 0
+      loopBlendPositionY: 0
+      loopBlendPositionXZ: 0
+      keepOriginalOrientation: 0
+      keepOriginalPositionY: 1
+      keepOriginalPositionXZ: 0
+      heightFromFeet: 0
+      mirror: 0
+      bodyMask: 01000000010000000100000001000000010000000100000001000000010000000100000001000000010000000100000001000000
+      curves: []
+      events: []
+      transformMask: []
+      maskType: 3
+      maskSource: {instanceID: 0}
+      additiveReferencePoseFrame: 0.96
+    isReadable: 0
+  meshes:
+    lODScreenPercentages: []
+    globalScale: 1
+    meshCompression: 0
+    addColliders: 0
+    useSRGBMaterialColor: 1
+    sortHierarchyByName: 1
+    importPhysicalCameras: 1
+    importVisibility: 1
+    importBlendShapes: 1
+    importCameras: 1
+    importLights: 1
+    nodeNameCollisionStrategy: 1
+    fileIdsGeneration: 2
+    swapUVChannels: 0
+    generateSecondaryUV: 0
+    useFileUnits: 1
+    keepQuads: 0
+    weldVertices: 1
+    bakeAxisConversion: 0
+    preserveHierarchy: 0
+    skinWeightsMode: 0
+    maxBonesPerVertex: 2
+    minBoneWeight: 0.001
+    optimizeBones: 1
+    meshOptimizationFlags: -1
+    indexFormat: 0
+    secondaryUVAngleDistortion: 8
+    secondaryUVAreaDistortion: 15.000001
+    secondaryUVHardAngle: 88
+    secondaryUVMarginMethod: 1
+    secondaryUVMinLightmapResolution: 40
+    secondaryUVMinObjectScale: 1
+    secondaryUVPackMargin: 4
+    useFileScale: 1
+    strictVertexDataChecks: 0
+  tangentSpace:
+    normalSmoothAngle: 60
+    normalImportMode: 0
+    tangentImportMode: 3
+    normalCalculationMode: 4
+    legacyComputeAllNormalsFromSmoothingGroupsWhenMeshHasBlendShapes: 0
+    blendShapeNormalImportMode: 1
+    normalSmoothingSource: 0
+  referencedClips: []
+  importAnimation: 1
+  humanDescription:
+    serializedVersion: 3
+    human: []
+    skeleton:
+    - name: nyanbat_anim(Clone)
+      parentName: 
+      position: {x: 0, y: 0, z: 0}
+      rotation: {x: 0, y: 0, z: 0, w: 1}
+      scale: {x: 1, y: 1, z: 1}
+    - name: pPlane2
+      parentName: nyanbat_anim(Clone)
+      position: {x: 0.03462196, y: 0.05866624, z: -0.012184318}
+      rotation: {x: 0.25356904, y: 0.6170538, z: 0.7024978, w: 0.2478795}
+      scale: {x: 2.0837834, y: 1, z: -2.126568}
+    - name: transform6
+      parentName: pPlane2
+      position: {x: -0, y: 0, z: 0}
+      rotation: {x: 0, y: -0, z: -0, w: 1}
+      scale: {x: 1, y: 1, z: 1}
+    - name: pSphereShape4
+      parentName: nyanbat_anim(Clone)
+      position: {x: 0.0017550089, y: 0.05096635, z: 0.00062429305}
+      rotation: {x: 0, y: -0, z: -0, w: 1}
+      scale: {x: 1, y: 1, z: 1}
+    - name: body1
+      parentName: nyanbat_anim(Clone)
+      position: {x: 0.0002195903, y: 0.041548308, z: 0}
+      rotation: {x: 0, y: -0, z: -0.7071068, w: 0.7071068}
+      scale: {x: 1, y: 1, z: 1}
+    - name: body2
+      parentName: body1
+      position: {x: -0.011775987, y: 0, z: 0}
+      rotation: {x: 0, y: -0, z: -0, w: 1}
+      scale: {x: 1, y: 1, z: 1}
+    - name: R1
+      parentName: body1
+      position: {x: -0.0147199845, y: -0.008831991, z: -0.010975992}
+      rotation: {x: 0.033032387, y: 0.3146174, z: 0.94345784, w: 0.099055775}
+      scale: {x: 1, y: 1, z: 1}
+    - name: R2
+      parentName: R1
+      position: {x: -0.02814923, y: 4.6877885e-18, z: -7.319188e-18}
+      rotation: {x: 0.47128022, y: 0.17763095, z: 0.1488355, w: 0.8509937}
+      scale: {x: 1, y: 1, z: 1}
+    - name: R3
+      parentName: R2
+      position: {x: -0.01786894, y: 4.204297e-18, z: 4.5544875e-20}
+      rotation: {x: 0.54786074, y: -0.24816999, z: -0.05290899, w: 0.7971581}
+      scale: {x: 1, y: 1, z: 1}
+    - name: R4
+      parentName: R3
+      position: {x: -0.021972038, y: 2.8865798e-17, z: -3.3151476e-18}
+      rotation: {x: 0, y: -0, z: -0, w: 1}
+      scale: {x: 1, y: 1, z: 1}
+    - name: L1
+      parentName: body1
+      position: {x: -0.014719993, y: 0.00883199, z: -0.010976}
+      rotation: {x: 0.22160229, y: 0.9223976, z: -0.3075943, w: -0.073898315}
+      scale: {x: 1, y: 1, z: 1}
+    - name: L2
+      parentName: L1
+      position: {x: 0.02814926, y: 0.000000031090856, z: -0.000000023330328}
+      rotation: {x: 0.35516492, y: 0.5433372, z: 0.27158347, w: 0.7105526}
+      scale: {x: 1, y: 1, z: 1}
+    - name: L3
+      parentName: L2
+      position: {x: 0.017868934, y: 2.6645352e-17, z: -0.00000002334029}
+      rotation: {x: -0.000000029802319, y: 0.053339265, z: 0.000000119209275, w: 0.9985765}
+      scale: {x: 1, y: 1, z: 1}
+    - name: L4
+      parentName: L3
+      position: {x: 0.021971988, y: 3.1086245e-17, z: -0.000000013398834}
+      rotation: {x: 0, y: -0, z: -0, w: 1}
+      scale: {x: 1, y: 1, z: 1}
+    armTwist: 0.5
+    foreArmTwist: 0.5
+    upperLegTwist: 0.5
+    legTwist: 0.5
+    armStretch: 0.05
+    legStretch: 0.05
+    feetSpacing: 0
+    globalScale: 1
+    rootMotionBoneName: 
+    hasTranslationDoF: 0
+    hasExtraRoot: 1
+    skeletonHasParents: 1
+  lastHumanDescriptionAvatarSource: {instanceID: 0}
+  autoGenerateAvatarMappingIfUnspecified: 1
+  animationType: 2
+  humanoidOversampling: 1
+  avatarSetup: 0
+  addHumanoidExtraRootOnlyWhenUsingAvatar: 1
+  importBlendShapeDeformPercent: 1
+  remapMaterialsIfMaterialImportModeIsNone: 0
+  additionalBone: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
