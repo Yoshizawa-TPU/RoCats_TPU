@@ -1,5 +1,7 @@
 # RoCats_TPU
-本リポジトリはポートフォリオ用に作成されたものです。
+本リポジトリはポートフォリオ用に作成されたものです。<br>
+GoogleドライブポートフォリオULR:
+https://drive.google.com/drive/folders/1D41WiKqTtDbl2jf0On70B0bC8o_NDlqL?usp=drive_link
 
 担当：ゲームプログラマー　　
 人数：４人（プランナー１人・プログラマー２人・デザイナー１人）　　
